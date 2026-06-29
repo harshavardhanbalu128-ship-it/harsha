@@ -1,0 +1,15 @@
+[project]
+name = "calculator"
+version = "0.1.0"
+description = "A modular Python calculator with arithmetic, advanced math, statistics, and unit conversions"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["calculator"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
